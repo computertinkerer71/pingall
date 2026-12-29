@@ -1,5 +1,5 @@
 # pingall
-Multi IP address python ping tool
+Ping All: Multi IP address python ping tool. AI generated.
 
 Second iteration of the 'pingit.py' tool.
 
